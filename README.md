@@ -44,3 +44,5 @@ Untuk menambahkan skrip baru, pastikan untuk:
 3. Menguji fungsionalitas sebelum mengajukan pull request.
 
 ---
+
+## test n8n auto PR from n8n
